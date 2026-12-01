@@ -1,0 +1,5 @@
+# Finales de línea consistentes entre Windows (local) y Linux (CI)
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.jar binary
